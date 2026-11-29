@@ -1,0 +1,34 @@
+{
+  "width": 192,
+  "height": 192,
+  "anchor": {
+    "x": 85,
+    "y": 184
+  },
+  "frames": [
+    {
+      "file": "frames/frame-01.png",
+      "durationMs": 410
+    },
+    {
+      "file": "frames/frame-02.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/frame-03.png",
+      "durationMs": 160
+    },
+    {
+      "file": "frames/frame-04.png",
+      "durationMs": 230
+    },
+    {
+      "file": "frames/frame-05.png",
+      "durationMs": 200
+    },
+    {
+      "file": "frames/frame-06.png",
+      "durationMs": 240
+    }
+  ]
+}

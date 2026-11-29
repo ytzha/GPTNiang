@@ -1,0 +1,46 @@
+{
+  "width": 192,
+  "height": 192,
+  "anchor": {
+    "x": 85,
+    "y": 184
+  },
+  "frames": [
+    {
+      "file": "frames/click-01.png",
+      "durationMs": 60
+    },
+    {
+      "file": "frames/click-02.png",
+      "durationMs": 70
+    },
+    {
+      "file": "frames/click-03.png",
+      "durationMs": 60
+    },
+    {
+      "file": "frames/click-04.png",
+      "durationMs": 80
+    },
+    {
+      "file": "frames/click-05.png",
+      "durationMs": 140
+    },
+    {
+      "file": "frames/click-06.png",
+      "durationMs": 90
+    },
+    {
+      "file": "frames/click-07.png",
+      "durationMs": 90
+    },
+    {
+      "file": "frames/click-08.png",
+      "durationMs": 110
+    },
+    {
+      "file": "frames/click-09.png",
+      "durationMs": 120
+    }
+  ]
+}

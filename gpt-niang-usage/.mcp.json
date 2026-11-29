@@ -1,0 +1,1 @@
+{"mcpServers":{"gpt-niang-usage":{"command":"node","args":["${CLAUDE_PLUGIN_ROOT}/runtime/mcp.mjs"],"env_vars":["CODEX_APP_TOOLS_PIPE_PATH","CODEX_THREAD_ID","CODEX_APP_TOOLS_CALLER_HOST_ID","CODEX_INTERNAL_ORIGINATOR_OVERRIDE"]}}}

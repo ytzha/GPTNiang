@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "defaultAction": "idle",
+  "actions": {
+    "idle": {
+      "manifest": "idle.json",
+      "playback": "loop"
+    },
+    "working": {
+      "manifest": "working/working.json",
+      "playback": "loop"
+    },
+    "drag": {
+      "manifest": "drag/drag.json",
+      "playback": "loop"
+    },
+    "click": {
+      "manifest": "click/click.json",
+      "playback": "once"
+    },
+    "sleep": {
+      "manifest": "sleep/sleep.json",
+      "playback": "loop"
+    },
+    "working-seated-left": {
+      "manifest": "working-seated-left/working-seated-left.json",
+      "playback": "loop"
+    },
+    "working-seated-center": {
+      "manifest": "working-seated-center/working-seated-center.json",
+      "playback": "loop"
+    },
+    "working-seated-right": {
+      "manifest": "working-seated-right/working-seated-right.json",
+      "playback": "loop"
+    }
+  }
+}

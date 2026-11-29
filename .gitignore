@@ -1,0 +1,7 @@
+/dist/
+**/installation.json
+**/settings.json
+**/presence.json
+**/node_modules/
+*.log
+*.tmp

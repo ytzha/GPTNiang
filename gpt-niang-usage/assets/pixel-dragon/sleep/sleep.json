@@ -1,0 +1,99 @@
+{
+  "width": 192,
+  "height": 192,
+  "anchor": {
+    "x": 85,
+    "y": 184
+  },
+  "frames": [
+    {
+      "file": "frames/sleep-01.png",
+      "durationMs": 140
+    },
+    {
+      "file": "frames/sleep-02.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-03.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-04.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-05.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-06.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-07.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-08.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-09.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-10.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-11.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-12.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-13.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-14.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-15.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-16.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-17.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-18.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-19.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-20.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-21.png",
+      "durationMs": 180
+    },
+    {
+      "file": "frames/sleep-22.png",
+      "durationMs": 180
+    }
+  ],
+  "loopFrom": 2
+}
